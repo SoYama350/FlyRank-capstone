@@ -1,0 +1,32 @@
+---
+description: Core project standards for FlyRank capstone
+alwaysApply: true
+---
+
+# FlyRank Project Standards
+
+## Overview
+
+FlyRank is a capstone project for ranking and comparing flight options. Keep changes focused, well-tested, and documented.
+
+## Code Quality
+
+- Write clear, self-documenting code with meaningful names
+- Prefer small, focused functions over large monoliths
+- Handle errors explicitly; never swallow exceptions silently
+- Add comments only for non-obvious business logic
+
+## Git Workflow
+
+- Use [Conventional Commits](https://www.conventionalcommits.org/) for all commit messages
+- Keep commits atomic — one logical change per commit
+- Common types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`
+
+## Examples
+
+```
+feat: add flight price comparison endpoint
+fix: correct timezone offset in departure filter
+docs: update API usage in README
+chore: add cursor rules for AI-assisted development
+```

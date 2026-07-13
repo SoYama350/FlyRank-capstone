@@ -1,0 +1,37 @@
+---
+description: Frontend React/TypeScript patterns for FlyRank UI
+globs: **/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Frontend Patterns
+
+## Components
+
+- Use functional components with hooks
+- Colocate component-specific styles and tests near the component file
+- Extract reusable logic into custom hooks (e.g., `useFlightSearch`)
+
+## State Management
+
+- Prefer local state; lift only when multiple siblings need the same data
+- Use React Query or SWR for server state and caching
+
+## Example
+
+```tsx
+// ✅ GOOD — focused component with typed props
+interface FlightCardProps {
+  flight: Flight;
+  onSelect: (id: string) => void;
+}
+
+export function FlightCard({ flight, onSelect }: FlightCardProps) {
+  return (
+    <article onClick={() => onSelect(flight.id)}>
+      <h3>{flight.airline}</h3>
+      <p>{flight.price}</p>
+    </article>
+  );
+}
+```

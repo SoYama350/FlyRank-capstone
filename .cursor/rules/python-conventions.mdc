@@ -1,0 +1,35 @@
+---
+description: Python coding conventions for FlyRank backend
+globs: **/*.py
+alwaysApply: false
+---
+
+# Python Conventions
+
+## Style
+
+- Follow PEP 8 naming: `snake_case` for functions/variables, `PascalCase` for classes
+- Use type hints on public function signatures
+- Keep modules under 300 lines; split when they grow larger
+
+## Error Handling
+
+```python
+# ❌ BAD
+try:
+    result = fetch_flights(origin, dest)
+except Exception:
+    pass
+
+# ✅ GOOD
+try:
+    result = fetch_flights(origin, dest)
+except FlightAPIError as e:
+    logger.error("Flight lookup failed", extra={"origin": origin, "dest": dest})
+    raise
+```
+
+## Data Models
+
+- Use dataclasses or Pydantic models for flight/ranking data
+- Validate user input at API boundaries, not deep in business logic
