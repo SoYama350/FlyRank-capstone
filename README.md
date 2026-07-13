@@ -1,5 +1,5 @@
-Developer || Mohamed(soyama)
-Front-end || React developer 
+# Developer || Mohamed(soyama)
+# Front-end || React developer 
 
 
 # FlyRank Capstone
