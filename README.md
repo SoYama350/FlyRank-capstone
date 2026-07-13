@@ -1,3 +1,7 @@
+Developer || Mohamed(soyama)
+Front-end || React developer 
+
+
 # FlyRank Capstone
 
 FlyRank is a capstone project for ranking and comparing flight options.
